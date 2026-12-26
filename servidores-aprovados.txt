@@ -1,4 +1,0 @@
-# CS+ Teste — servidores liberados
-# Um servidor por linha, do jeito que se digita no login.
-# Quem manda nesta lista é o dono: servidor novo só entra
-# depois que ele testa e libera no aplicativo (modo dono).
